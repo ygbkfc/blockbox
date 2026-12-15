@@ -1,0 +1,20 @@
+{
+  "version": "1.1.20",
+  "date": "2026-12-15",
+  "lite": true,
+  "android_version": "1.0.18-lite",
+  "android_version_code": 19,
+  "android_url": "https://ghproxy.net/https://github.com/ygbkfc/blockbox/releases/download/v1.1.20/Blockbox-Android-Lite-1.0.18-debug.apk",
+  "android_url_backup": "https://gh-proxy.com/https://github.com/ygbkfc/blockbox/releases/download/v1.1.20/Blockbox-Android-Lite-1.0.18-debug.apk",
+  "android_url_direct": "https://github.com/ygbkfc/blockbox/releases/download/v1.1.20/Blockbox-Android-Lite-1.0.18-debug.apk",
+  "android_sha256": "BE77FF9202E9A58BEC65E22ADE052B33AB8083C685F9AF60F354ABFC52999DB5",
+  "android_size": 74997519,
+  "android_notes": "轻量版 1.0.18-lite：流畅省电，无观战、地图只二维、无玻璃模糊、后台不轮询息屏挂机。同包名同签名覆盖安装保数据，更新走独立轻量清单。",
+  "android_lite_version": "1.0.18-lite",
+  "android_lite_version_code": 19,
+  "android_lite_url": "https://ghproxy.net/https://github.com/ygbkfc/blockbox/releases/download/v1.1.20/Blockbox-Android-Lite-1.0.18-debug.apk",
+  "android_lite_url_direct": "https://github.com/ygbkfc/blockbox/releases/download/v1.1.20/Blockbox-Android-Lite-1.0.18-debug.apk",
+  "android_lite_sha256": "BE77FF9202E9A58BEC65E22ADE052B33AB8083C685F9AF60F354ABFC52999DB5",
+  "android_lite_size": 74997519,
+  "android_lite_notes": "轻量版 1.0.18-lite：流畅省电，无观战、地图只二维、无玻璃模糊、后台不轮询息屏挂机。同包名同签名覆盖安装保数据，更新走独立轻量清单。"
+}
