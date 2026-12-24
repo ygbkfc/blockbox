@@ -1,7 +1,7 @@
-# 方块盒子 Blockbox
+# 方块盒子开服面板 Blockbox Server Panel
 
 > 不用敲指令、不用改配置，十分钟搭起你自己的 Minecraft 服务器。
-> 电脑版和安卓版，把开服从「查教程改文件」变成「点几下」。
+> 这是开服面板，不是游戏启动器。电脑版和安卓版，把开服从「查教程改文件」变成「点几下」。
 
 ![version](https://img.shields.io/badge/version-1.3.1-green) ![platform](https://img.shields.io/badge/platform-Windows%20%7C%20Android-blue) ![license](https://img.shields.io/badge/%E4%BD%BF%E7%94%A8-%E5%85%8D%E8%B4%B9-orange)
 
